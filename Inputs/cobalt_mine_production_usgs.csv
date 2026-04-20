@@ -1,0 +1,25 @@
+country,iso3,year,quantity_tonnes,units,source
+Congo (Kinshasa),COD,2024,226000,tonnes (metal content),USGS MCS 2025
+Indonesia,IDN,2024,35000,tonnes (metal content),USGS MCS 2025
+Russia,RUS,2024,8000,tonnes (metal content),USGS MCS 2025
+Australia,AUS,2024,4780,tonnes (metal content),USGS MCS 2025
+Canada,CAN,2024,3350,tonnes (metal content),USGS MCS 2025
+Cuba,CUB,2024,3450,tonnes (metal content),USGS MCS 2025
+Madagascar,MDG,2024,3100,tonnes (metal content),USGS MCS 2025
+Philippines,PHL,2024,3100,tonnes (metal content),USGS MCS 2025
+Papua New Guinea,PNG,2024,2630,tonnes (metal content),USGS MCS 2025
+China,CHN,2024,2000,tonnes (metal content),USGS MCS 2025
+Türkiye,TUR,2024,2200,tonnes (metal content),USGS MCS 2025
+United States,USA,2024,200,tonnes (metal content),USGS MCS 2025
+Congo (Kinshasa),COD,2025,230000,tonnes (metal content),USGS MCS 2025 (estimate)
+Indonesia,IDN,2025,44000,tonnes (metal content),USGS MCS 2025 (estimate)
+Russia,RUS,2025,7700,tonnes (metal content),USGS MCS 2025 (estimate)
+Australia,AUS,2025,3700,tonnes (metal content),USGS MCS 2025 (estimate)
+Canada,CAN,2025,3500,tonnes (metal content),USGS MCS 2025 (estimate)
+Cuba,CUB,2025,2000,tonnes (metal content),USGS MCS 2025 (estimate)
+Madagascar,MDG,2025,3900,tonnes (metal content),USGS MCS 2025 (estimate)
+Philippines,PHL,2025,3700,tonnes (metal content),USGS MCS 2025 (estimate)
+Papua New Guinea,PNG,2025,2800,tonnes (metal content),USGS MCS 2025 (estimate)
+China,CHN,2025,2000,tonnes (metal content),USGS MCS 2025 (estimate)
+Türkiye,TUR,2025,1900,tonnes (metal content),USGS MCS 2025 (estimate)
+United States,USA,2025,300,tonnes (metal content),USGS MCS 2025 (estimate)
